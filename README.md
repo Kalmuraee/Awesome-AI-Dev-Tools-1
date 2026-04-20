@@ -18,6 +18,7 @@ Curated list of AI tools for developers.
 | Aider | Terminal-based AI pair programming tool with git-aware edits. | https://aider.chat | `cli`, `git`, `open-source` |
 | Continue | Open-source AI coding assistant for VS Code and JetBrains IDEs. | https://continue.dev | `open-source`, `ide`, `llm` |
 | Cursor | AI-first code editor with codebase-aware generation and agent workflows. | https://cursor.com | `editor`, `agent`, `refactoring` |
+| OpenMagic | Browser-side AI coding toolbar for editing live web apps with context capture and approved diffs. | https://github.com/Kalmuraee/OpenMagic | `browser`, `context`, `diff` |
 | GitHub Copilot | AI pair programmer for code completion, chat, and inline edits. | https://github.com/features/copilot | `autocomplete`, `assistant`, `ide` |
 | Sourcegraph Cody | AI coding assistant that understands large codebases and repositories. | https://sourcegraph.com/cody | `codebase`, `search`, `chat` |
 
