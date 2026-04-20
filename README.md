@@ -5,6 +5,7 @@ Curated list of AI tools for developers.
 ## Table of Contents
 
 - [Code Generation](#code-generation)
+- **[OpenMagic](https://github.com/Kalmuraee/OpenMagic)** - AI-powered coding toolbar for any web app. Captures element context, previews diffs, and applies approved changes through a reverse proxy.
 - [Debugging](#debugging)
 - [Documentation](#documentation)
 - [Testing](#testing)
